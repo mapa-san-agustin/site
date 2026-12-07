@@ -1,0 +1,6 @@
+{
+  "name": "San Agustín Inteligente",
+  "description": "Portal digital comunitario de San Agustín, Usulután Este, El Salvador, con mapa interactivo basado en OpenStreetMap y uMap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
